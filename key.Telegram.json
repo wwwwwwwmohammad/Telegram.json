@@ -1,151 +1,109 @@
-{
+ {
   "config": {
-    "maintenance": false,
-    "silentCheck": true,
-    "timezone": "Asia/iran",
-    "broadcastEnabled": false,
-    "broadcastMessage": "🌄 Morning good",
-    "adminUrl": "https://t.me/grassmohammad",
-    "tgBotToken": "9290370367:AAG3srW5aFC0kG2X_5oNm4TgFLVc-x0EPbE",
-    "tgChatId": "8190327265"
+    "country": "Iran",
+    "backgroundTheme": "rain",
+    "updateAvailable": false,
+    "themeColor": "#8e44ad",
+    "textColor": "#FFFFFF"
   },
-  "security": {
-    "packageName": "com.dpmods",
-    "killOnMismatch": false
-  },
-  "ui": {
+  "loginDialog": {
     "title": "رمز عبور(1234)",
     "subtitle": "",
-    "loginBtn": "ورود",
-    "adminBtn": "مدیر تلگرام کلید",
-    "errorTitle": "Server Error",
-    "errorSub": "Cannot connect to authentication server.",
-    "enableParticles": true,
-    "particleColor1": "#ff00ea",
-    "particleColor2": "#0000ff",
-    "socials": {
-      "telegram": true,
-      "youtube": false,
-      "instagram": false
-    }
+    "loginButtonText": "ورود",
+    "adminButtonText": "مدیر تلگرام کلید",
+    "adminUrl": "https://t.me/grassmohammad"
   },
-  "theme": {
-    "useCustom": true,
-    "background": "#ca272727",
-    "accent": "#ff00c948",
-    "text": "#ffffff",
-    "subText": "#aaaaaa"
+  "updateDialog": {
+    "title": "V2rayVPN",
+    "subtitle": "",
+    "downloadButtonText": "🔒🔒",
+    "downloadUrl": "",
+    "showAdminButton": false,
+    "adminButtonText": "Contact Support",
+    "adminUrl": ""
   },
-  "social_links": {
-    "telegram": "https://t.me/grassmohammad",
-    "youtube": "https://youtube.com/",
-    "instagram": "https://instagram.com/"
-  },
-  "promo": {
-    "enabled": false,
-    "text": "🛒 Morning",
-    "url": "https://t.me/grassmohammad"
-  },
-  "update": {
-    "available": false,
-    "force": false,
-    "version": "12.0.0",
-    "url": "https://example.com/update.apk"
-  },
-  "blacklist": [
-    "BANNED_DEVICE_ID_2",
-    "BANNED_DEVICE_ID_2"
-  ],
   "keys": {
-    "VIP_GOLD": {
-      "type": "lifetime",
-      "interval": "1d",
-      "notify": true,
-      "toast": "🔐🕙"
-    },
-    "VIP_SILVER": {
-      "type": "lifetime",
-      "interval": "12h",
-      "notify": true,
-      "toast": "🥈🔐🕙"
-    },
-    "TRIAL_1HOUR": {
-      "type": "duration",
-      "value": "1h",
+    "Mohammad-11": {
+      "expiry": "10m",
       "interval": "everytime",
-      "notify": true,
-      "toast": "⏳🔐🕙"
+      "toast": "No🕛⏳"
     },
-    "TRIAL_1DAY": {
-      "type": "duration",
-      "value": "1d",
-      "interval": "everytime",
-      "notify": true,
-      "toast": "📅🔐🕙"
+    "Mohammad-128235653": {
+      "expiry": "1m",
+      "interval": "1week",
+      "toast": "✅ محمد ✅"
     },
-    "YOUTUBER_KEY": {
-      "type": "lifetime",
-      "devices": [
-        "DEVICE_ID_OF_YOUTUBER_1",
-        "DEVICE_ID_OF_YOUTUBER_2"
-      ],
-      "interval": "1w",
-      "notify": false,
-      "toast": "🔐🕙"
+    "8-DAY-KEY": {
+      "expiry": "2m",
+      "interval": "1week",
+      "toast": "3-Day License Verified ✅"
     },
-    "RESELLER_PANEL": {
-      "type": "date",
-      "value": "2030-12-31",
+    "7-DAY-WEEKLY": {
+      "expiry": "7d",
       "interval": "1d",
-      "notify": true,
-      "toast": "🔐🕙"
+      "toast": "Weekly Pass Active 📅"
     },
-    "WEEKLY_SUB": {
-      "type": "duration",
-      "value": "7d",
-      "interval": "6h",
-      "notify": true,
-      "toast": "🔐🕙"
+    "MONTHLY-VIP": {
+      "expiry": "1m",
+      "interval": "1week",
+      "toast": "Welcome back, Monthly VIP! 💎"
     },
-    "MONTHLY_SUB": {
-      "type": "duration",
-      "value": "30d",
-      "interval": "1d",
-      "notify": true,
-      "toast": "🔐🕙"
+    "YEARLY-PRO": {
+      "expiry": "1y",
+      "interval": "1week",
+      "toast": "Yearly Subscription Valid 🌟"
     },
+    "LIFETIME-GOD": {
+      "expiry": "lifetime",
+      "interval": "30d",
+      "toast": "Lifetime Access Granted 👑"
+    },
+    
     "1234": {
-      "type": "everytime",
+      "expiry": "3000000d",
       "interval": "3000000d",
-      "notify": true,
-      "value": "2047-05-01",
-      "toast": "🪪ID",
-      "devices": [
+      "device_ids": [
         "1e676b4a583054ed",
-        "332dcbb5e12a3c86"
-      ]
-    },
-    "ADMIN_ACCESS": {
-      "type": "lifetime",
-      "devices": [
-        "YOUR_PERSONAL_DEVICE_ID"
+        "c0cc3d21d83f5c36",
+        "9976d31cc9c795cf",
+        "bbe99075ae8e9dd0",
+        "b9304375c4baae49",
+        "f0becd73c10c593a",
+        "4de65351e61238d2",
+        "6f0f5d858ce18944",
+        "a22e7fdef13bc7ef",
+        "e83808af11039394",
+        "51dc4c1fbe35e964",
+        "bc8353a7a1675ece",
+        "1cb49064c699373f",
+        "617e52a45076ddaf",
+        "eed8a7892823ac3f",
+        "4483c59a5145b764",
+        "another_device_id_here",
+        "another_device_id_here",
+        "another_device_id_here",
+        "another_device_id_here",
+        "another_device_id_here",
+        "another_device_id_here",
+        "another_device_id_here",
+        "another_device_id_here",
+        "another_device_id_here",
+        "another_device_id_here",
+        "another_device_id_here",
+        "another_device_id_here",
+        "another_device_id_here",
+        "another_device_id_here",
       ],
-      "notify": false,
-      "toast": "🔐🕙"
+      "toast": "OK📱"
     },
-    "DPMods": {
-      "type": "duration",
+    "FIXED-DATE-KEY": {
+      "expiry": "2024-12-31",
       "interval": "everytime",
-      "notify": true,
-      "value": "1h",
-      "toast": "🔐🕙"
+      "toast": "OK✅🌐"
     },
-    "atul": {
-      "type": "date",
-      "interval": "everytime",
-      "notify": true,
-      "value": "2025-11-25",
-      "toast": "🔐🕙"
-    }
+    "SIMPLE-KEY-OLD-STYLE1": "2024-01-01"
   }
 }
+
+false
+true
