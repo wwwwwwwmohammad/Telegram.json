@@ -11,7 +11,7 @@
   },
   "security": {
     "packageName": "com.dpmods",
-    "killOnMismatch": false
+    "killOnMismatch": true
   },
   "ui": {
     "title": "رمز عبور(1234)",
