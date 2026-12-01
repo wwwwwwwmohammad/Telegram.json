@@ -3,7 +3,7 @@
     "maintenance": false,
     "silentCheck": true,
     "timezone": "Asia/iran",
-    "broadcastEnabled": false,
+    "broadcastEnabled": true,
     "broadcastMessage": "🌄 Morning good",
     "adminUrl": "https://t.me/grassmohammad",
     "tgBotToken": "9290370367:AAG3srW5aFC0kG2X_5oNm4TgFLVc-x0EPbE",
@@ -115,14 +115,14 @@
       "toast": "🔐🕙"
     },
     "1234": {
-      "type": "everytime",
+      "type": "date",
       "interval": "3000000d",
       "notify": true,
       "value": "2047-05-01",
       "toast": "🪪ID",
       "devices": [
         "1e676b4a583054ed",
-        "332dcbb5e12a3c86"
+        "TESTER_DEVICE_2"
       ]
     },
     "ADMIN_ACCESS": {
